@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧰 Python Tools
+# Python Tools
 
 A small collection of practical Python scripts I use day to day: compress whole folders of PDFs, encrypt them, and a couple of fun desktop helpers. Easy to read and easy to adapt.
 
